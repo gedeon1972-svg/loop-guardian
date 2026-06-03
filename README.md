@@ -16,7 +16,7 @@ Añade este paso en tu flujo de trabajo de GitHub Actions (`.github/workflows/tu
 
 ```yaml
 - name: Proteger contra bucles
-  uses: TU_USUARIO_DE_GITHUB/loop-guardian-skill@v1
+  uses: gedeon1972-svg/loop-guardian-skill@v1
   with:
     max_attempts: '3'
     error_output: ${{ steps.agente.outputs.error }}
