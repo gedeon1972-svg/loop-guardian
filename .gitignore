@@ -1,0 +1,9 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Memoria local del Guardian (¡Crucial para no subir tu historial!)
+.guardian_state.json
+
+# Variables de entorno
+.env

@@ -1,0 +1,20 @@
+name: 'LoopGuardian para OpenCode'
+description: 'Freno de mano algorítmico. Detiene bucles infinitos de agentes IA y salva tus tokens.'
+author: 'LoopGuardian'
+branding:
+  icon: 'shield'
+  color: 'red'
+inputs:
+  max_attempts:
+    description: 'Intentos máximos permitidos antes de congelar'
+    required: false
+    default: '3'
+  error_output:
+    description: 'El último error arrojado por el agente'
+    required: true
+runs:
+  using: 'composite'
+  steps:
+    - name: 'Ejecutar Supervisor de Bucles'
+      shell: bash
+      run: python ${{ github.action_path }}/guardian.py "${{ inputs.max_attempts }}" "${{ inputs.error_output }}"
